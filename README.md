@@ -1,15 +1,28 @@
-# Simple Reflex Vaccum Agent Comprehend-code
+# Simple Reflex Vaccum Agent 
 
-This is a short automateed vaccum cleaner agent code. 
-There is no need to geive any input from the user. It understands the envirnoment and takes the decision.
+This project implements a Simple Reflex Agent, an AI agent that chooses actions based only on the current situation using simple if-else rules.
 
-### Steps to Implement
+## How it Works
 
-Can run in any python environment such as Jupyter Notebook, Google Colab, PyCharm, etc 
+The agent looks at the current input (percept).
 
-Download this file https://github.com/Laksheeta/Simple-Reflex-Vaccum-Agent/blob/main/Simple%20Reflex%20Vaccum%20Agent.py
-and upload it into any python environment.
+It follows predefined rules.
+It does not use memory or past history.
 
-Download this file to run on Jupyter Notebook https://github.com/Laksheeta/Simple-Reflex-Vaccum-Agent/blob/main/vacuum.ipynb
+## Example
+if percept == "DIRTY":
+    action = "CLEAN"
+else:
+    action = "MOVE"
+
+
+# Run
+python main.py
+
+# Files
+
+agent.py – Simple Reflex Agent logic
+environment.py – Environment setup
+main.py – Runs the agent
 
 
